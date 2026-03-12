@@ -1,0 +1,9 @@
+fastapi==0.129.0
+uvicorn==0.41.0
+
+langchain-core==1.2.9
+langchain-groq==1.1.2
+langchain-ollama==1.0.1
+langchain-openai==1.1.7
+langgraph==1.0.8python-dotenv==1.2.1
+structlog==25.5.0
